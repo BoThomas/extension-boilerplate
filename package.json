@@ -24,6 +24,6 @@
         "@churchtools/churchtools-client": "^1.4.0",
         "@types/node": "^24.3.0",
         "typescript": "^5.9.2",
-        "vite": "^7.1.2"
+        "vite": "^7.3.8"
     }
 }
